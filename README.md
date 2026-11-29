@@ -40,3 +40,6 @@ python3 main.py# CSE103 Lab 3
 This repository contains my CSE103 lab exercises.
 
 Created by: Saloni
+
+## Description
+CSE103 lab repository — LAB 3.
